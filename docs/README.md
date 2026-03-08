@@ -54,8 +54,12 @@ This analysis uses three key metrics to identify product relationships:
 - Countries: 38 countries
 
 **Analysis Focus:**
-- **UK customers only** (91% of data)
-- Rationale: Cleaner patterns, reduced bias, stronger associations
+After initial exploration, I focused the analysis on United Kingdom customers only (91% of data). The UK represents 91% of all transactions (495k out of 541k), and limiting to one market provides:
+
+- Cleaner product association patterns
+- Stronger Lift values with less noise
+- More reliable recommendations for the UK market
+- Reduced bias from small-volume international orders
 
 ![Analysis Focus](../image/Analysis%20Focus.png)
 
