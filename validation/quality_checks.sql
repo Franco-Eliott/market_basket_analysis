@@ -52,7 +52,3 @@ SELECT
     LEAST(COUNT(*), 100)::TEXT AS expected_rows
 FROM retail.product_pairs_filtered
 WHERE lift >= 1.5;
-
--- ============================================================================
--- IF ALL CHECKS PASS, YOU'RE READY FOR PHASE 2: EXCEL DASHBOARD!
--- ============================================================================
